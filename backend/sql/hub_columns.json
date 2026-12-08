@@ -1,0 +1,125 @@
+{
+  "people": [
+    "id",
+    "email",
+    "name",
+    "is_admin",
+    "disabled",
+    "phone",
+    "profile_completed"
+  ],
+  "sessions": [
+    "id",
+    "csrf",
+    "user_id",
+    "expires",
+    "mode"
+  ],
+  "challenges": [
+    "id",
+    "sid",
+    "email",
+    "purpose",
+    "code_hash",
+    "expires",
+    "attempts",
+    "used",
+    "created"
+  ],
+  "rate_events": [
+    "bucket",
+    "created"
+  ],
+  "grants": [
+    "sid",
+    "slug",
+    "expires"
+  ],
+  "projects": [
+    "slug",
+    "title",
+    "description",
+    "category",
+    "completion_date",
+    "contributors",
+    "source_url",
+    "source_public",
+    "state"
+  ],
+  "assignments": [
+    "user_id",
+    "slug"
+  ],
+  "settings": [
+    "key",
+    "value"
+  ],
+  "audit": [
+    "id",
+    "at",
+    "actor",
+    "action",
+    "details"
+  ],
+  "reports": [
+    "id",
+    "user_id",
+    "slug",
+    "title",
+    "data",
+    "created"
+  ],
+  "captcha_tokens": [
+    "hash",
+    "created"
+  ],
+  "collaborator_library": [
+    "id",
+    "data"
+  ],
+  "login_states": [
+    "hash",
+    "sid",
+    "provider",
+    "verifier",
+    "expires"
+  ],
+  "social_identities": [
+    "provider",
+    "subject",
+    "user_id"
+  ],
+  "github_frontends": [
+    "slug",
+    "repo",
+    "sha",
+    "html",
+    "updated"
+  ],
+  "project_documents": [
+    "slug",
+    "user_id",
+    "data",
+    "updated"
+  ],
+  "import_drafts": [
+    "id",
+    "owner",
+    "expires",
+    "data"
+  ],
+  "import_versions": [
+    "id",
+    "slug",
+    "repo",
+    "sha",
+    "html",
+    "title",
+    "description",
+    "created"
+  ],
+  "import_ai_usage": [
+    "owner",
+    "at"
+  ]
+}

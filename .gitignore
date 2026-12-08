@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+**/.provider-*.tmp
+**/instance/
+**/node_modules/
+**/__pycache__/
+work/

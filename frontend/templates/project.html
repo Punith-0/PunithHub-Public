@@ -1,0 +1,3 @@
+{% extends 'base.html' %}
+{% block scripts %}<script src="/static/projects.js" defer></script>{% endblock %}
+{% block content %}<section class="section project-workspace"><div class="focus-context"><button id="back-hub" class="text-button">← Back to Hub</button><div class="focus-project-label"><span>BY PUNITH DEWANGAN</span><strong id="focus-project-title">{{ slug|replace('-', ' ')|title }}</strong></div></div><div id="project-heading" class="project-heading"></div><div id="project-content" aria-live="polite"><p class="muted">Loading your workspace…</p></div></section>{% endblock %}

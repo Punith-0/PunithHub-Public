@@ -1,0 +1,53 @@
+services:
+  - type: web
+    name: punithhub-skillswap
+    runtime: node
+    plan: free
+    buildCommand: cd integrations/skillswap && npm ci --include=dev && npm run build
+    startCommand: cd integrations/skillswap && npm run db:migrate && npm start
+    healthCheckPath: /health
+    autoDeployTrigger: off
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22
+      - key: LOCAL_DEMO
+        value: "false"
+      - key: HUB_ONLY
+        value: "true"
+      - key: MYSQL_SSL
+        value: "true"
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: OWNER_EMAIL
+        value: info.punith@gmail.com
+      - key: PUBLIC_ORIGIN
+        value: https://punith030.pythonanywhere.com
+      - key: HUB_ORIGIN
+        value: https://punith030.pythonanywhere.com
+      - key: HUB_BRIDGE_SECRET
+        sync: false
+      - key: MYSQL_HOST
+        sync: false
+      - key: MYSQL_PORT
+        sync: false
+      - key: MYSQL_DATABASE
+        sync: false
+      - key: MYSQL_USER
+        sync: false
+      - key: MYSQL_PASSWORD
+        sync: false
+      - key: MYSQL_SSL_CA
+        sync: false
+      - key: BREVO_API_KEY
+        sync: false
+      - key: BREVO_SENDER_EMAIL
+        sync: false
+      - key: BREVO_SENDER_NAME
+        value: PunithHub
+      - key: RECAPTCHA_SITE_KEY
+        sync: false
+      - key: RECAPTCHA_SECRET_KEY
+        sync: false
+

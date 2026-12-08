@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <title>Punith — connected ideas</title>
+  <rect x="3" y="3" width="74" height="74" rx="20" fill="#101b2c" stroke="#72f2cc" stroke-opacity=".45"/>
+  <path d="M26 58V23H43C59 23 59 45 43 45H26" stroke="#72f2cc" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M44 45L56 58M56 58H66M26 58H16" stroke="#bda9ff" stroke-width="2"/>
+  <circle cx="56" cy="58" r="4" fill="#bda9ff"/>
+  <circle cx="16" cy="58" r="3" fill="#72f2cc"/>
+  <circle cx="62" cy="20" r="3" fill="#ffd083"/>
+  <path d="M57 20H51M62 25V30" stroke="#ffd083" stroke-opacity=".6"/>
+</svg>

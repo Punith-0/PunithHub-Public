@@ -1,0 +1,1 @@
+{"version":1,"slug":"my-notebook","title":"My notebook","description":"A private learning notebook built with React and PunithHub.","runtime":"static","frontend":{"entry":"dist/index.html"},"auth":"punithhub","database":{"engine":"managed-json"}}
