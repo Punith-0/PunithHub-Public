@@ -1,0 +1,46 @@
+/* Grand Line palette for the hub and its sign-in screen. */
+html[data-hub-theme="grand-line"] body:is([data-page="home"], [data-page="hub"], [data-page="signin"]) {
+  --grand-navy: #070b14;
+  --grand-surface: #101a2c;
+  --grand-gold: #e0b76c;
+  --grand-ink: #f3ede2;
+  --grand-muted: #abb8cb;
+  --grand-border: #51432f;
+  background: radial-gradient(ellipse at 80% 5%, #292334 0%, transparent 52%), var(--grand-navy);
+  color: var(--grand-ink);
+}
+
+html[data-hub-theme="grand-line"] body:is([data-page="home"], [data-page="hub"], [data-page="signin"]) .topbar {
+  background: #0b1220;
+  border-bottom: 1px solid var(--grand-border);
+}
+
+html[data-hub-theme="grand-line"] body:is([data-page="home"], [data-page="hub"]) :is(.hero h1, .section-heading h2) {
+  font-family: Georgia, serif;
+  color: var(--grand-ink);
+}
+
+html[data-hub-theme="grand-line"] body:is([data-page="home"], [data-page="hub"]) :is(.reveal-word, .eyebrow, .accent, .brand-sub) {
+  color: var(--grand-gold);
+}
+
+html[data-hub-theme="grand-line"] body:is([data-page="home"], [data-page="hub"]) :is(.hero-description, .hero-caption, .section-heading p) {
+  color: var(--grand-muted);
+}
+
+html[data-hub-theme="grand-line"] body:is([data-page="home"], [data-page="hub"]) :is(.portrait-stage, .portfolio-strip, .project-grid article) {
+  background: var(--grand-surface);
+  border-color: var(--grand-border);
+}
+
+html[data-hub-theme="grand-line"] body:is([data-page="home"], [data-page="hub"]) .hero .button,
+html[data-hub-theme="grand-line"] body[data-page="signin"] #auth-submit {
+  background: var(--grand-gold);
+  border-color: var(--grand-gold);
+  color: var(--grand-navy);
+}
+
+html[data-hub-theme="grand-line"] body:is([data-page="home"], [data-page="hub"], [data-page="signin"]) :focus-visible {
+  outline: 2px solid var(--grand-gold);
+  outline-offset: 4px;
+}

@@ -1,12 +1,12 @@
 /* Appearance changes colours only; project workspaces retain their own layouts. */
 (() => {
   const css=document.createElement('link');css.rel='stylesheet';css.href='/static/workspace-themes.css';document.head.append(css);
-  const label=document.createElement('label');label.className='theme-picker';label.innerHTML='Theme <select aria-label="Colour theme"><option value="noir">Noir</option><option value="arcade">Arcade</option><option value="classic">Classic light</option><option value="indigo">Indigo</option><option value="midnight">Midnight blue</option><option value="ember">Ember</option><option value="paper">Warm paper</option></select>';
+  const label=document.createElement('label');label.className='theme-picker';label.innerHTML='Theme <select aria-label="Colour theme"><option value="grand-line">Grand Line</option><option value="noir">Noir</option><option value="arcade">Arcade</option><option value="classic">Classic light</option><option value="indigo">Indigo</option><option value="midnight">Midnight blue</option><option value="ember">Ember</option><option value="paper">Warm paper</option></select>';
   document.querySelector('.topbar').append(label);
   const select=label.querySelector('select');
-  let saved='arcade';try{saved=localStorage.getItem('hub.theme')||saved;}catch{}
-  function apply(value){const theme=['noir','arcade','classic','indigo','midnight','ember','paper'].includes(value)?value:'arcade';document.documentElement.dataset.hubTheme=theme;document.documentElement.style.colorScheme=['classic','paper'].includes(theme)?'light':'dark';select.value=theme;const game=document.querySelector('link[href="/static/game-theme.css"]');if(game)game.disabled=['classic','paper'].includes(theme);try{localStorage.setItem('hub.theme',theme);}catch{}}
-  try{if(['home','hub'].includes(document.body.dataset.page)&&!localStorage.getItem('hub.arcade-default-v2')){saved='arcade';localStorage.setItem('hub.arcade-default-v2','1');}}catch{}apply(saved);select.addEventListener('change',()=>apply(select.value));
+  let saved='grand-line';try{saved=localStorage.getItem('hub.theme')||saved;}catch{}
+  function apply(value){const theme=['grand-line','noir','arcade','classic','indigo','midnight','ember','paper'].includes(value)?value:'arcade';document.documentElement.dataset.hubTheme=theme;document.documentElement.style.colorScheme=['classic','paper'].includes(theme)?'light':'dark';select.value=theme;const game=document.querySelector('link[href="/static/game-theme.css"]');if(game)game.disabled=['classic','paper'].includes(theme)||(theme==='grand-line'&&['home','hub','signin'].includes(document.body.dataset.page));try{localStorage.setItem('hub.theme',theme);}catch{}}
+  apply(saved);select.addEventListener('change',()=>apply(select.value));
 })();
 /* Shared UI: all identity and permission decisions are made by the server. */
 const $ = (s, root=document) => root.querySelector(s);
